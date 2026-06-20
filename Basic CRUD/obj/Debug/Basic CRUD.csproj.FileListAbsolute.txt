@@ -1,0 +1,23 @@
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.exe.config
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.exe
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.pdb
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csprojResolveAssemblyReference.cache
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic_CRUD.Basic_CRUD.resources
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic_CRUD.Properties.Resources.resources
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csproj.GenerateResource.Cache
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.exe
+C:\Users\CSS_PC_14\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.pdb
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.exe.config
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.exe
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.pdb
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csprojAssemblyReference.cache
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic_CRUD.Basic_CRUD.resources
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic_CRUD.Properties.Resources.resources
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csproj.GenerateResource.cache
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csproj.CoreCompileInputs.cache
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.csproj.CopyComplete
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.exe
+C:\Users\julius\Desktop\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.pdb
+D:\Julius Files\BSIT III\SA\#Cystem DB\Basic CRUD\Basic CRUD\bin\Debug\Basic CRUD.exe.config
+D:\Julius Files\BSIT III\SA\#Cystem DB\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.exe
+D:\Julius Files\BSIT III\SA\#Cystem DB\Basic CRUD\Basic CRUD\obj\Debug\Basic CRUD.pdb
